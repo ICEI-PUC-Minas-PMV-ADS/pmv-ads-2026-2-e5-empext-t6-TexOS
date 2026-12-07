@@ -1,6 +1,6 @@
 # 📊 Relatório de Contribuições do Projeto
 
-**Última atualização:** 30/11/2026 00:28
+**Última atualização:** 07/12/2026 00:27
 
 ---
 
@@ -9,16 +9,22 @@
 | Aluno                   |   Commits |   Linhas+ |   Linhas- |   Arquivos |   Docs Commits |   Docs Arquivos |
 |-------------------------|-----------|-----------|-----------|------------|----------------|-----------------|
 | Luiz Guilherme Franchim |         7 |      1395 |        49 |         27 |              6 |               3 |
-| github-actions[bot]     |        17 |       110 |        46 |          3 |             17 |               1 |
+| github-actions[bot]     |        18 |       114 |        52 |          3 |             18 |               1 |
 
 
 ## 📅 Contribuições Semanais (Todo o Semestre)
 
-**2026-11-16**: github-actions[bot]: 2
+**2026-11-30**: github-actions[bot]: 1
+
+**2026-11-23**: github-actions[bot]: 1
+
+**2026-11-16**: github-actions[bot]: 1
 
 **2026-11-09**: github-actions[bot]: 1
 
-**2026-10-26**: github-actions[bot]: 2
+**2026-11-02**: github-actions[bot]: 1
+
+**2026-10-26**: github-actions[bot]: 1
 
 **2026-10-19**: github-actions[bot]: 1
 
